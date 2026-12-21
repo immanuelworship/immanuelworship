@@ -48,7 +48,6 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradie
       <a class="service disabled" data-service="spotify"><span class="symbol">≋</span><span><strong>Spotify</strong><span class="note">스포티파이</span></span></a>
       <a class="service disabled" data-service="apple"><span class="symbol">♪</span><span><strong>Apple Music</strong><span class="note">애플뮤직</span></span></a>
     </div>
-    <a class="all" href="https://album.link/immanuel-blessing" target="_blank" rel="noopener">전체 음원 서비스에서 듣기 <span aria-hidden="true">↗</span></a>
   </section>
   <section class="tracks">
     <h3>TRACK LIST</h3>
@@ -61,16 +60,16 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradie
   <footer class="footer">IMMANUEL WORSHIP · MUSIC THAT SHARES LOVE & GRACE</footer>
 </main>
 <script>
-/* 확인된 공식 앨범 링크. Melon과 Apple Music은 아직 개별 앨범 주소 미확인 */
+/* IMMANUEL WORSHIP 1집 〈축복〉 공식 스트리밍 앨범 링크 */
 const links = {
-  melon:"",
+  melon:"https://www.melon.com/album/detail.htm?albumId=15945691&ref=W20300",
   genie:"https://www.genie.co.kr/detail/albumInfo?axnm=88527710",
   flo:"https://www.music-flo.com/detail/album/468272994",
   bugs:"https://music.bugs.co.kr/album/20859945",
   vibe:"https://vibe.naver.com/album/39367570",
   youtube:"https://music.youtube.com/playlist?list=OLAK5uy_lOIKiAHWoDGvdhpe42RTiCFX0XB7DTSoI",
   spotify:"https://open.spotify.com/intl-ko/album/0rnEybyE6uQbJ0orGE6bGk",
-  apple:""
+  apple:"https://music.apple.com/kr/album/the-blessing-ep/6842311474"
 };
 document.querySelectorAll('[data-service]').forEach(el=>{const url=links[el.dataset.service];if(url){el.href=url;el.target='_blank';el.rel='noopener';el.classList.remove('disabled')}else{el.setAttribute('aria-disabled','true')}});
 </script>
